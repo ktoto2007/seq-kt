@@ -36,4 +36,4 @@ async function main(pk) {
   }
 }
 
-main()
+main(1)

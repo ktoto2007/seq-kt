@@ -11,6 +11,7 @@ async function getCountriesWithCities(params) {
     const result = await Country.findAll({
         include: [{model: City, as: 'cities'}]
     })
+    return result
 }
 
 async function getCountriesByPk(pk) {
@@ -26,6 +27,7 @@ async function getCitiesFromRussia(params) {
             where: {name: 'Россия'}
         }]
     })
+    return result
 }
 
 module.exports = {getCountries, getCitiesFromRussia, getCountriesWithCities, getCountriesByPk}
